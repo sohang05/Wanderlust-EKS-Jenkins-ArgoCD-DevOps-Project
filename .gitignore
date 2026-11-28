@@ -1,0 +1,29 @@
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfvars.json
+*.tfplan
+.terraformrc
+terraform.rc
+
+# Keep .terraform.lock.hcl
+
+# AWS credentials and secrets
+.env
+.env.*
+!.env.example
+.aws/
+
+# SSH private keys
+*.pem
+*.ppk
+*.key
+terra-key
+eks-nodegroup-key
+
+# Logs and temporary files
+*.log
+*.tmp
